@@ -46,14 +46,19 @@ A web app that lets project owners run token airdrop campaigns on the Ethereum S
 - Accessible forms and buttons
 - Hover effects and transitions
 
-**5. `/.env.local` (Configuration)**
+**5. `/.env.local` (Configuration - NOT in version control)**
+
+**⚠️ IMPORTANT: This file is in `.gitignore` and should NEVER be committed to GitHub**
+
 ```
 REACT_APP_NETWORK_NAME=Ethereum Sepolia Testnet
 REACT_APP_NETWORK_ID=11155111
 REACT_APP_CHAIN_ID=11155111
-REACT_APP_TOKEN_ADDRESS=0x34f4a84AB3FF54E5f6d41b8B158BF3321f6D394C
-REACT_APP_AIRDROP_MANAGER_ADDRESS=0x72D32EF2387362EA8CaF91d74Dc53585A43685E9
+REACT_APP_TOKEN_ADDRESS=YOUR_TOKEN_CONTRACT_ADDRESS
+REACT_APP_AIRDROP_MANAGER_ADDRESS=YOUR_AIRDROP_MANAGER_ADDRESS
 ```
+
+Replace the placeholders with your actual contract addresses from Remix deployment.
 
 ### Backend (Node.js)
 - **Location**: `c:\Users\User\Desktop\airdrop-campaign-manager\backend`

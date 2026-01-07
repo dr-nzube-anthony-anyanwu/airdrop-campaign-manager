@@ -150,7 +150,9 @@ npm install
 
 ### Frontend Configuration (Required)
 
-Create or update `frontend/.env.local`:
+**⚠️ IMPORTANT: Never commit `.env.local` to GitHub. This file contains sensitive contract addresses.**
+
+Create or update `frontend/.env.local` (this file is in `.gitignore`):
 
 ```env
 # Network Configuration
@@ -159,8 +161,9 @@ REACT_APP_NETWORK_ID=11155111
 REACT_APP_CHAIN_ID=11155111
 
 # Smart Contract Addresses (from Remix deployment)
-REACT_APP_TOKEN_ADDRESS=0x34f4a84AB3FF54E5f6d41b8B158BF3321f6D394C
-REACT_APP_AIRDROP_MANAGER_ADDRESS=0x72D32EF2387362EA8CaF91d74Dc53585A43685E9
+# IMPORTANT: Replace with YOUR actual contract addresses
+REACT_APP_TOKEN_ADDRESS=YOUR_TOKEN_CONTRACT_ADDRESS
+REACT_APP_AIRDROP_MANAGER_ADDRESS=YOUR_AIRDROP_MANAGER_ADDRESS
 ```
 
 **How to Get Contract Addresses:**
@@ -169,6 +172,7 @@ REACT_APP_AIRDROP_MANAGER_ADDRESS=0x72D32EF2387362EA8CaF91d74Dc53585A43685E9
 2. Deploy your AirdropManager contract on Remix to Sepolia
 3. Copy both contract addresses from the Remix deployment panel
 4. Update the `.env.local` file with these addresses
+5. **Do NOT** share or commit `.env.local` to version control
 
 ### Backend Configuration (Optional)
 
